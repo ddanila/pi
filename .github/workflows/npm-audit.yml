@@ -1,8 +1,6 @@
 name: npm audit
 
 on:
-  schedule:
-    - cron: '37 7 * * 1'
   workflow_dispatch:
 
 permissions:
